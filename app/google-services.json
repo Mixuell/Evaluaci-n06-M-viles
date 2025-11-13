@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "769799362571",
+    "project_id": "evaluacion06-f8b67",
+    "storage_bucket": "evaluacion06-f8b67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769799362571:android:4574d5e8153dbb47730f0e",
+        "android_client_info": {
+          "package_name": "com.tecsup.evaluacin06_carasas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9DK7tcNZZacIhrt5hVxT8FMlVfnobcCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
